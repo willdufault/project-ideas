@@ -1,1 +1,13 @@
 # project-ideas
+
+- [ ] AI code review tool that can leave PRs (like CodeRabbit/Greptile)
+- [ ] AI skill for self-contained interface-level programming; ignore implementation
+- [ ] AI skill that generates personalized docs jumping into new repo
+- [ ] AI software factory framework
+- [ ] AI work buddy: LLM searches available scripts folder and pieces together inputs/outputs to complete tasks
+- [ ] CFN/TF template builder: web UI with all resource types that pre-populates fields
+- [ ] Custom AI chatbot for me, f\&f; BYO OpenRouter key
+- [ ] Fast fancy browser diffchecker with WASM (like free Diffchecker)
+- [ ] Infra-dev pipeline: thin layer between dev and infra-owned templates (CFN + Jinja deploy library)
+- [ ] Modern git / version control system (like Anthropic Scion)
+- [ ] PokeDoku heuristic solver
