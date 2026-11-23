@@ -5,6 +5,7 @@
 - [ ] AI skill for self-contained interface-level programming; ignore implementation
 - [ ] AI skill that generates personalized docs jumping into new repo
 - [ ] AI software factory framework
+- [ ] AI study tool to generate tests and flash cards from study material
 - [ ] AI work buddy: LLM searches available scripts folder and pieces together inputs/outputs to complete tasks
 - [ ] CFN/TF template builder: web UI with all resource types that pre-populates fields
 - [ ] Fast fancy browser diffchecker with WASM (like free Diffchecker)
